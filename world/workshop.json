@@ -1,0 +1,31 @@
+{
+  "start": "/foyer",
+  "goal": { "room": "/vault", "code": "NOEL" },
+  "rooms": {
+    "/": { "children": ["foyer", "sorting", "dispatch", "vault"], "files": {} },
+    "/foyer": {
+      "children": [],
+      "files": {
+        "briefing.txt": "The sleigh bell is missing and takeoff is in minutes. Search /sorting and /dispatch. Recover the four-letter code, unlock /vault, and ring the bell from inside."
+      }
+    },
+    "/sorting": {
+      "children": [],
+      "files": {
+        "manifest.txt": "RETURNED / blue parcel / ribbon: ST\nSLEIGH / silver parcel / ribbon: NO\nHOLD / green parcel / ribbon: AR",
+        "note.txt": "Only the SLEIGH parcel matters. Its two ribbon letters go first."
+      }
+    },
+    "/dispatch": {
+      "children": [],
+      "files": {
+        "radio.log": "19:01 TEST / trailer: ZZ\n19:02 HOLD / trailer: UP\n19:03 TAKEOFF / trailer: EL",
+        "note.txt": "Use the two trailer letters from the TAKEOFF call to finish the code."
+      }
+    },
+    "/vault": {
+      "children": [],
+      "files": { "bell.txt": "There it is. Type ring to signal the sleigh." }
+    }
+  }
+}
